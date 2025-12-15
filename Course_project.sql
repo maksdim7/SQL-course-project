@@ -1,12 +1,3 @@
--- MySQL dump 10.13  Distrib 8.0.36, for Win64 (x86_64)
---
--- Host: 127.0.0.1    Database: course_project
--- ------------------------------------------------------
--- Server version	8.3.0
---
--- Table structure for table `blocked`
---
-
 DROP TABLE IF EXISTS `blocked`;
 
 CREATE TABLE `blocked` (
@@ -69,9 +60,7 @@ CREATE TABLE `communication` (
 -- Dumping data for table `communication`
 --
 LOCK TABLES `communication` WRITE;
-/*!40000 ALTER TABLE `communication` DISABLE KEYS */;
 INSERT INTO `communication` VALUES (1,1,2,'2024-04-06 10:00:00','Здравей, Петър! Как си?'),(2,2,1,'2024-04-06 10:05:00','Здравей, Иван! Добре съм, благодаря!'),(3,3,1,'2024-04-06 11:00:00','Здравей, Иван! Виждам, че си включен.'),(4,4,5,'2024-04-06 13:10:00','Хей Вероника, как си?'),(5,4,6,'2024-04-06 18:00:00','Братле, знаеш ли защо Вероника не ми отговаря?'),(6,6,4,'2024-04-06 18:05:00','Питах я и ми каза, че те блокирала, защото си досаден'),(7,4,6,'2024-04-06 18:15:00','Ясно, благодаря за инфото');
-/*!40000 ALTER TABLE `communication` ENABLE KEYS */;
 UNLOCK TABLES;
 
 --
@@ -165,5 +154,3 @@ BEGIN
     CLOSE communication_cursor;
 END ;;
 DELIMITER ;
-
--- Dump completed on 2025-12-15 20:30:29
